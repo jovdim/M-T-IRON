@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt - M&T IRON</title>
+  <meta name="description" content="Kontaktujte M&T IRON pre bezplatnú konzultáciu a cenovú ponuku.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+
+  <nav id="nav_1" data-section="nav_1" class="main-nav nav-solid">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-bold" data-section="nav_1" data-field="logo_text">M&T IRON</span><span class="logo-dot"></span></a>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" data-section="nav_1" data-field="links"></ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container"><span class="tag-label">Kontakt</span><h1>Kontaktujte ma</h1><p>Rád vám poradím a pripravím cenovú ponuku</p></div>
+  </header>
+
+  <!-- Contact: Centered card on dark bg with info chips -->
+  <section id="contact_1" data-section="contact_1" class="contact-centered animate-on-scroll">
+    <div class="container">
+      <div class="contact-chips">
+        <div class="chip"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-section="contact_1" data-field="address"></span></div>
+        <div class="chip"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span data-section="contact_1" data-field="email"></span></div>
+        <div class="chip"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span data-section="contact_1" data-field="hours"></span></div>
+      </div>
+      <div class="contact-card-center">
+        <form class="contact-form" onsubmit="event.preventDefault();">
+          <h3>Napíšte nám</h3>
+          <div class="cf-row"><div class="cf-group"><label for="name">Meno</label><input type="text" id="name" name="name" placeholder="Vaše meno" required></div><div class="cf-group"><label for="tel">Telefón</label><input type="tel" id="tel" name="phone" placeholder="+421..."></div></div>
+          <div class="cf-group"><label for="email-input">Email</label><input type="email" id="email-input" name="email" placeholder="vas@email.sk" required></div>
+          <div class="cf-group"><label for="msg">Správa</label><textarea id="msg" name="message" rows="4" placeholder="Popíšte váš projekt..." required></textarea></div>
+          <button type="submit" class="btn btn-amber btn-full">Odoslať správu</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq_1" data-section="faq_1" class="section faq animate-on-scroll">
+    <div class="container">
+      <div class="sec-head"><span class="tag-label">FAQ</span><h2 data-section="faq_1" data-field="headline"></h2></div>
+      <div class="faq-grid" data-section="faq_1" data-field="items"></div>
+    </div>
+  </section>
+
+  <!-- Service Area -->
+  <section id="service_area_1" data-section="service_area_1" class="section svc-area animate-on-scroll">
+    <div class="container">
+      <div class="sec-head"><span class="tag-label">Pôsobnosť</span><h2 data-section="service_area_1" data-field="headline"></h2><p data-section="service_area_1" data-field="text"></p></div>
+      <div class="area-pills" data-section="service_area_1" data-field="areas"></div>
+    </div>
+  </section>
+
+  <footer id="footer_1" data-section="footer_1" class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><h3 data-section="footer_1" data-field="logo_text">M&T IRON</h3><p data-section="footer_1" data-field="description"></p></div>
+        <div class="footer-links"><h4>Navigácia</h4><ul data-section="footer_1" data-field="links"></ul></div>
+        <div class="footer-social-col" data-section="footer_1" data-field="social"></div>
+      </div>
+      <div class="footer-bottom"><p data-section="footer_1" data-field="copyright_text"></p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+{
+  "site_name": "M & T IRON s.r.o.",
+  "site_url": "https://mtiron.sk",
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "type": "navigation",
+      "id": "nav_1",
+      "label": "Navigácia",
+      "order": 1,
+      "fields": {
+        "logo_text": "M&T IRON",
+        "links": [
+          { "id": "nav_link_1", "label": "Domov", "url": "index.html" },
+          { "id": "nav_link_2", "label": "Služby", "url": "services.html" },
+          { "id": "nav_link_3", "label": "Galéria", "url": "gallery.html" },
+          { "id": "nav_link_4", "label": "Kontakt", "url": "contact.html" }
+        ]
+      }
+    },
+    {
+      "type": "hero",
+      "id": "hero_1",
+      "label": "Hero Banner",
+      "order": 2,
+      "page": "home",
+      "fields": {
+        "headline": "Šikovná pomoc pre vašu firmu, dom či byt",
+        "subheadline": "Komplexné stavebné, inštalatérske a elektroinštalačné služby v Bytči a okolí. Od drobných opráv po kompletné rekonštrukcie.",
+        "cta_text": "Kontaktujte ma",
+        "cta_url": "contact.html",
+        "cta_secondary_text": "Moje služby",
+        "cta_secondary_url": "services.html",
+        "background_image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1400&q=80"
+      }
+    },
+    {
+      "type": "about",
+      "id": "about_1",
+      "label": "O mne",
+      "order": 3,
+      "page": "home",
+      "fields": {
+        "headline": "Skúsenosti, prax a hodnoty",
+        "text": "M&T IRON s.r.o. ponúka širokú škálu služieb v oblasti stavebníctva, inštalatérskych prác a elektroinštalácií. S dlhoročnými skúsenosťami v odbore zabezpečíme kvalitnú realizáciu vášho projektu od začiatku do konca.",
+        "text_secondary": "Či ide o kompletné rekonštrukcie domov a bytov, inštaláciu kúrenia, vodovodu, alebo elektrických rozvodov — vždy kladieme dôraz na precíznosť, kvalitné materiály a spokojnosť zákazníka.",
+        "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80",
+        "image_secondary": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80"
+      }
+    },
+    {
+      "type": "services_grid",
+      "id": "services_1",
+      "label": "Prehľad služieb",
+      "order": 4,
+      "page": "home",
+      "fields": {
+        "headline": "Moje služby",
+        "subheadline": "Komplexné riešenia pre váš dom, byt alebo firmu",
+        "items": [
+          { "id": "svc_1", "title": "Elektroinštalácie", "description": "Elektrické rozvody, osvetlenie, zásuvky a vypínače. Vnútorné aj vonkajšie elektroinštalácie.", "icon": "zap", "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80" },
+          { "id": "svc_2", "title": "Inštalatérske práce", "description": "Vodovodné a kanalizačné rozvody, výmena potrubí, montáž sanity a armatúr.", "icon": "droplet", "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600&q=80" },
+          { "id": "svc_3", "title": "Stavebné práce", "description": "Rekonštrukcie, prístavby, murárske práce, omietky a betónové konštrukcie.", "icon": "hard-hat", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" },
+          { "id": "svc_4", "title": "Maľovanie a tapetovanie", "description": "Profesionálne maľovanie interiérov, tapetovanie, stierky a dekoratívne povrchy.", "icon": "paintbrush", "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" }
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "id": "stats_1",
+      "label": "Štatistiky",
+      "order": 5,
+      "page": "home",
+      "fields": {
+        "items": [
+          { "id": "stat_1", "value": "10", "suffix": "+", "label": "Rokov skúseností" },
+          { "id": "stat_2", "value": "300", "suffix": "+", "label": "Dokončených projektov" },
+          { "id": "stat_3", "value": "100", "suffix": "%", "label": "Spokojnosť klientov" },
+          { "id": "stat_4", "value": "5", "suffix": "", "label": "Typov služieb" }
+        ]
+      }
+    },
+    {
+      "type": "testimonials",
+      "id": "testimonials_1",
+      "label": "Referencie",
+      "order": 6,
+      "page": "home",
+      "fields": {
+        "headline": "Referencie zákazníkov",
+        "subheadline": "Čo hovoria naši spokojní klienti",
+        "items": [
+          { "id": "test_1", "name": "Miroslav Jančík", "text": "Kompletná rekonštrukcia bytu vrátane elektriky a vodovodu. Práca na výbornej úrovni, dodržaný termín a férová cena.", "role": "Bytová rekonštrukcia, Bytča", "rating": 5 },
+          { "id": "test_2", "name": "Zuzana Matejková", "text": "Maľovanie celého domu a výmena elektrických zásuviek. Čistá, rýchla a profesionálna práca. Ďakujem!", "role": "Rodinný dom, Žilina", "rating": 5 },
+          { "id": "test_3", "name": "Ján Durčák", "text": "Inštalácia podlahového kúrenia a nových radiátorov. Spokojnosť na 100%. Odporúčam každému v okolí.", "role": "Novostavba, Bytča", "rating": 5 }
+        ]
+      }
+    },
+    {
+      "type": "cta_banner",
+      "id": "cta_1",
+      "label": "Výzva k akcii",
+      "order": 7,
+      "page": "home",
+      "fields": {
+        "headline": "Máte projekt na mysli?",
+        "text": "Kontaktujte ma pre bezplatnú konzultáciu a cenovú ponuku. Postarám sa o váš dom, byt alebo firmu.",
+        "cta_text": "Kontaktujte ma",
+        "cta_url": "contact.html",
+        "background_image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1400&q=80"
+      }
+    },
+    {
+      "type": "services_grid",
+      "id": "services_detail_1",
+      "label": "Detailné služby",
+      "order": 2,
+      "page": "services",
+      "fields": {
+        "headline": "Kompletný prehľad služieb",
+        "subheadline": "Všetko, čo potrebujete pre váš dom alebo firmu",
+        "items": [
+          { "id": "svc_d_1", "title": "Elektrické rozvody", "description": "Kompletné elektrické rozvody a inštalácie pre novostavby a rekonštrukcie. Inštalácie stropných svietidiel, úsporné osvetlenie.", "icon": "zap", "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80" },
+          { "id": "svc_d_2", "title": "Zásuvky a vypínače", "description": "Výmena elektrických zásuviek a vypínačov, osadenie nových bodov, vnútorné a vonkajšie elektroinštalácie.", "icon": "plug", "image": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600&q=80" },
+          { "id": "svc_d_3", "title": "Vodovodné rozvody", "description": "Opravy a výmena vodovodných potrubí, montáž vodovodných armatúr a batérií, prípojky.", "icon": "droplet", "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600&q=80" },
+          { "id": "svc_d_4", "title": "Kúrenie", "description": "Inštalácia a výmena radiátorov, podlahové kúrenie, kotly na plyn, pelety a drevo, tepelné čerpadlá.", "icon": "flame", "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80" },
+          { "id": "svc_d_5", "title": "Stavebné práce", "description": "Rekonštrukcie a prístavby, murárske práce, omietky, podlahy, obklady a dlažby.", "icon": "hard-hat", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" },
+          { "id": "svc_d_6", "title": "Údržba a opravy", "description": "Záhradné práce, údržba domácností, drobné opravy, montážne a demontážne práce.", "icon": "tool", "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" }
+        ]
+      }
+    },
+    {
+      "type": "features",
+      "id": "features_1",
+      "label": "Výhody",
+      "order": 3,
+      "page": "services",
+      "fields": {
+        "headline": "Prečo spolupracovať s nami",
+        "subheadline": "Kvalita, spoľahlivosť a individuálny prístup",
+        "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80",
+        "items": [
+          { "id": "feat_1", "title": "Komplexné služby", "description": "Elektroinštalácie, voda, kúrenie, stavba aj údržba — všetko pod jednou strechou.", "icon": "check-circle" },
+          { "id": "feat_2", "title": "Férové ceny", "description": "Transparentné cenové ponuky bez skrytých poplatkov. Vždy viete, za čo platíte.", "icon": "bar-chart" },
+          { "id": "feat_3", "title": "Kvalitné materiály", "description": "Používame iba overené a kvalitné materiály od renomovaných dodávateľov.", "icon": "shield" },
+          { "id": "feat_4", "title": "Termíny", "description": "Dodržiavame dohodnuté termíny. Vaša spokojnosť je pre nás prioritou.", "icon": "clock" }
+        ]
+      }
+    },
+    {
+      "type": "gallery",
+      "id": "gallery_1",
+      "label": "Fotogaléria",
+      "order": 2,
+      "page": "gallery",
+      "fields": {
+        "headline": "Fotogaléria",
+        "subheadline": "Ukážky z našich realizácií a projektov",
+        "items": [
+          { "id": "gal_1", "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80", "caption": "Stavebné práce" },
+          { "id": "gal_2", "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80", "caption": "Elektroinštalácie" },
+          { "id": "gal_3", "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800&q=80", "caption": "Vodoinštalácie" },
+          { "id": "gal_4", "image": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80", "caption": "Rekonštrukcia bytu" },
+          { "id": "gal_5", "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80", "caption": "Kúrenie a radiátory" },
+          { "id": "gal_6", "image": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=800&q=80", "caption": "Osvetlenie interiéru" },
+          { "id": "gal_7", "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80", "caption": "Údržba a opravy" },
+          { "id": "gal_8", "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80", "caption": "Vonkajšie práce" },
+          { "id": "gal_9", "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80", "caption": "Kúpeľňa na kľúč" }
+        ]
+      }
+    },
+    {
+      "type": "contact",
+      "id": "contact_1",
+      "label": "Kontakt",
+      "order": 2,
+      "page": "contact",
+      "fields": {
+        "headline": "Kontaktujte ma",
+        "subheadline": "Rád vám poradím a pripravím cenovú ponuku",
+        "address": "Bytča, Slovensko",
+        "phone": "Kontaktujte nás",
+        "email": "info@mtiron.sk",
+        "hours": "Po - Pi: 7:00 - 17:00, So: 8:00 - 12:00"
+      }
+    },
+    {
+      "type": "faq",
+      "id": "faq_1",
+      "label": "Časté otázky",
+      "order": 3,
+      "page": "contact",
+      "fields": {
+        "headline": "Časté otázky",
+        "items": [
+          { "id": "faq_1_1", "question": "V akých oblastiach pôsobíte?", "answer": "Pôsobíme prevažne v Bytči a okolí, ale v prípade väčších zákaziek vieme dohodnúť práce aj vo vzdialenejších lokalitách." },
+          { "id": "faq_1_2", "question": "Robíte aj menšie opravy?", "answer": "Áno, radi pomôžeme aj s drobnými opravami — od kvapkajúceho kohútika po výmenu zásuvky." },
+          { "id": "faq_1_3", "question": "Ako rýchlo viete prísť?", "answer": "V závislosti od vyťaženosti vieme dohodnúť termín zvyčajne do niekoľkých dní. V naliehavých prípadoch aj skôr." },
+          { "id": "faq_1_4", "question": "Poskytujete cenové ponuky zadarmo?", "answer": "Áno, cenové ponuky sú u nás vždy bezplatné a nezáväzné." }
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "id": "service_area_1",
+      "label": "Oblasti pôsobenia",
+      "order": 4,
+      "page": "contact",
+      "fields": {
+        "headline": "Kde pôsobíme",
+        "text": "Naše služby poskytujeme v Bytči a blízkom okolí",
+        "areas": [
+          { "id": "area_1", "name": "Bytča" },
+          { "id": "area_2", "name": "Žilina" },
+          { "id": "area_3", "name": "Považská Bystrica" },
+          { "id": "area_4", "name": "Rajec" },
+          { "id": "area_5", "name": "Púchov" },
+          { "id": "area_6", "name": "Dubnica" }
+        ]
+      }
+    },
+    {
+      "type": "footer",
+      "id": "footer_1",
+      "label": "Päta stránky",
+      "order": 99,
+      "fields": {
+        "copyright_text": "2026 M&T IRON s.r.o. Všetky práva vyhradené.",
+        "description": "Komplexné stavebné, inštalatérske a elektroinštalačné služby v Bytči a okolí.",
+        "links": [
+          { "id": "foot_link_1", "label": "Domov", "url": "index.html" },
+          { "id": "foot_link_2", "label": "Služby", "url": "services.html" },
+          { "id": "foot_link_3", "label": "Galéria", "url": "gallery.html" },
+          { "id": "foot_link_4", "label": "Kontakt", "url": "contact.html" }
+        ],
+        "social": [
+          { "id": "social_1", "platform": "facebook", "url": "https://facebook.com" },
+          { "id": "social_2", "platform": "instagram", "url": "https://instagram.com" }
+        ]
+      }
+    }
+  ]
+}
